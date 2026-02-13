@@ -4,7 +4,6 @@ import {
   About,
   Achievement,
   Contact,
-  Feedbacks,
   Hero,
   Navbar,
   Preloader,
@@ -13,7 +12,9 @@ import {
 } from "./components";
 import EasterEggs from "./components/EasterEggs";
 import ElasticCursor from "./components/ElasticCursor";
-import SkillKeyboard from "./components/SkillKeyboard";
+// import SkillKeyboard from "./components/SkillKeyboard";
+import Skills from "./components/Skills";
+
 
 const App = () => {
   return (
@@ -32,9 +33,9 @@ const App = () => {
           <StarsCanvas />
           <About />
           <Achievement />
-          <SkillKeyboard />
+          {/* <SkillKeyboard /> */}
+          <Skills />
           <Works />
-          <Feedbacks />
           <div className="relative z-0">
             <Contact />
           </div>

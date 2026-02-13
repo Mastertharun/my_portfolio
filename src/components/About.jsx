@@ -47,20 +47,15 @@ const About = () => {
         variants={fadeIn("", "", 0.1, 1)}
         className="mt-4 text-secondary text-[17px] max-w-3xl leading-[30px]"
       >
-        I'm a genZcoder. A Full Stack Web developer with experience in
-        HTML, CSS, and JavaScript, and expertise in frameworks like React, and
-        Bootstrap. I'm a quick learner and to create efficient, scalable, and
-        user-friendly solutions that solve real-world problems. Let's work
-        together to bring our ideas to life!
+        I'm Tharunmadhav — a Full-Stack Web Developer and Data Analyst passionate about building modern, scalable, and intelligent digital experiences. I work with HTML, CSS, JavaScript, React, Node.js, and backend technologies to create seamless web applications.
+        I also specialize in data analytics and machine learning, transforming complex datasets into meaningful insights using Python, ML models, dashboards, and automation tools.
+        I'm a fast learner who loves experimenting, innovating, and solving real-world problems with clean design and smart engineering.
+        Let’s collaborate and turn ideas into powerful, real-world solutions!
+
       </motion.p>
       <button
         className="mt-10 px-6 py-3 text-white bg-gradient-to-r from-cyan-500 to-indigo-500 rounded-md shadow-md hover:bg-gradient-to-r hover:from-cyan-600 hover:to-indigo-600 focus:outline-none focus:ring-2 focus:ring-indigo-500 focus:ring-opacity-50"
-        onClick={() =>
-          window.open(
-            "https://www.youtube.com/@heygenzcoder",
-            "_blank"
-          )
-        }
+        onClick={() => window.location.href = "/Tharun_cv_.pdf"}
       >
         <span className="font-semibold flex gap-1.5 items-center"><RiBriefcase4Fill />Download Resume</span>
       </button>

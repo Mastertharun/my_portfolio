@@ -7,7 +7,6 @@ import {
   StarsCanvas,
 } from "./canvas";
 import Contact from "./Contact";
-import Feedbacks from "./Feedbacks";
 import Hero from "./Hero";
 import CanvasLoader from "./Loader";
 import Navbar from "./Navbar";
@@ -22,7 +21,6 @@ export {
   ComputersCanvas,
   Contact,
   EarthCanvas,
-  Feedbacks,
   Hero,
   Navbar,
   Preloader,

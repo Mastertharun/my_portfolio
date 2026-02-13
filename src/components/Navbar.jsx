@@ -4,36 +4,31 @@ import { Link } from "react-router-dom";
 import { logo } from "../assets";
 
 const NAV_LINKS = [
-  { title: "home", href: "#hero", img: "/assets/nav-link-previews/home.png" },
+  { title: "home", href: "#hero", img: "/assets/nav-link-previews/main.jpg" },
   {
     title: "about",
     href: "#about",
-    img: "/assets/nav-link-previews/about.png",
+    img: "/assets/nav-link-previews/overview.jpg",
   },
   {
     title: "achievements",
     href: "#achievements",
-    img: "/assets/nav-link-previews/achievements.png",
+    img: "/assets/nav-link-previews/achieve.jpg",
   },
   {
     title: "skills",
     href: "#skills",
-    img: "/assets/nav-link-previews/skills.png",
+    img: "/assets/nav-link-previews/skills.jpeg",
   },
   {
     title: "project",
     href: "#projects",
-    img: "/assets/nav-link-previews/projects.png",
-  },
-  {
-    title: "testimonials",
-    href: "#testimonials",
-    img: "/assets/nav-link-previews/testimonials.png",
+    img: "/assets/nav-link-previews/project.jpg",
   },
   {
     title: "contact",
     href: "#contact",
-    img: "/assets/nav-link-previews/contact.png",
+    img: "/assets/nav-link-previews/connect.jpg",
   },
 ];
 
